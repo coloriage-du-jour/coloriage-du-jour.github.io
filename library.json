@@ -1,0 +1,212 @@
+{
+  "channel": "Coloriage du jour",
+  "handle": "@coloriage.du.jour",
+  "through_day": 15,
+  "format": "One PDF per week",
+  "page_size": "US Letter (8.5 x 11 in)",
+  "packs": [
+    {
+      "week": 1,
+      "title": "Semaine 1",
+      "subtitle": "Pages 1 à 7 • 7 coloriages",
+      "file": "packs/coloriages-semaine-1-pages-001-007.pdf",
+      "cover": "assets/covers/coloriages-semaine-1-couverture.jpg",
+      "pages": [
+        {
+          "date": "2026-11-26",
+          "day": 1,
+          "en": "The little goalie",
+          "fr": "Le petit gardien de but",
+          "instagram": "https://www.instagram.com/p/DgN_G3_DuyY/",
+          "slug": "petit-gardien-de-but",
+          "tags": [
+            "hockey",
+            "sport"
+          ]
+        },
+        {
+          "date": "2026-11-26",
+          "day": 2,
+          "en": "The baby triceratops",
+          "fr": "Le bébé tricératops",
+          "instagram": "https://www.instagram.com/p/DgOFcozDhFI/",
+          "slug": "bebe-triceratops",
+          "tags": [
+            "dinosaure",
+            "dinosaur"
+          ]
+        },
+        {
+          "date": "2026-11-27",
+          "day": 3,
+          "en": "The astronaut",
+          "fr": "L’astronaute",
+          "instagram": "https://www.instagram.com/p/DgQpftSDjPc/",
+          "slug": "astronaute",
+          "tags": [
+            "espace",
+            "space"
+          ]
+        },
+        {
+          "date": "2026-11-29",
+          "day": 4,
+          "en": "The baby dragon",
+          "fr": "Le bébé dragon",
+          "instagram": "https://www.instagram.com/p/DgVQcCDDOfK/",
+          "slug": "bebe-dragon",
+          "tags": [
+            "dragon",
+            "fantastique"
+          ]
+        },
+        {
+          "date": "2026-11-29",
+          "day": 5,
+          "en": "The kitten and its ball of yarn",
+          "fr": "Le chaton et sa pelote",
+          "instagram": "https://www.instagram.com/p/DgWCKdCDySM/",
+          "slug": "chaton-et-pelote",
+          "tags": [
+            "chat",
+            "animaux",
+            "cat"
+          ]
+        },
+        {
+          "date": "2026-11-30",
+          "day": 6,
+          "en": "The octopus",
+          "fr": "La pieuvre",
+          "instagram": "https://www.instagram.com/p/DgYXUocjlET/",
+          "slug": "pieuvre",
+          "tags": [
+            "mer",
+            "pieuvre",
+            "octopus"
+          ]
+        },
+        {
+          "date": "2026-12-01",
+          "day": 7,
+          "en": "The unicorn",
+          "fr": "La licorne",
+          "instagram": "https://www.instagram.com/p/Dga8FXFjKmI/",
+          "slug": "licorne",
+          "tags": [
+            "licorne",
+            "fantastique",
+            "unicorn"
+          ]
+        }
+      ],
+      "pdf_pages": 8
+    },
+    {
+      "week": 2,
+      "title": "Semaine 2",
+      "subtitle": "Pages 8 à 14 • 7 coloriages",
+      "file": "packs/coloriages-semaine-2-pages-008-014.pdf",
+      "cover": "assets/covers/coloriages-semaine-2-couverture.jpg",
+      "pages": [
+        {
+          "date": "2026-12-02",
+          "day": 8,
+          "en": "The baby penguin with a scarf",
+          "fr": "Le bébé manchot avec écharpe",
+          "instagram": "https://www.instagram.com/p/Dgdi2DPjMFT/",
+          "slug": "bebe-manchot-echarpe",
+          "tags": [
+            "hiver",
+            "manchot",
+            "penguin"
+          ]
+        },
+        {
+          "date": "2026-12-03",
+          "day": 9,
+          "en": "The fox in the snow",
+          "fr": "Le renard dans la neige",
+          "instagram": "https://www.instagram.com/p/DggFYOtjkIn/",
+          "slug": "renard-dans-la-neige",
+          "tags": [
+            "hiver",
+            "renard",
+            "fox"
+          ]
+        },
+        {
+          "date": "2026-12-04",
+          "day": 10,
+          "en": "The smiling hot chocolate mug",
+          "fr": "La tasse de chocolat chaud rigolarde",
+          "instagram": "https://www.instagram.com/p/DgiqNdQCST3/",
+          "slug": "tasse-chocolat-chaud",
+          "tags": [
+            "hiver",
+            "chocolat chaud",
+            "hot chocolate"
+          ]
+        },
+        {
+          "date": "2026-12-05",
+          "day": 11,
+          "en": "The baby polar bear",
+          "fr": "L’ourson polaire",
+          "instagram": "https://www.instagram.com/p/DglPIsmjO46/",
+          "slug": "ourson-polaire",
+          "tags": [
+            "hiver",
+            "ours",
+            "polar bear"
+          ]
+        },
+        {
+          "date": "2026-12-06",
+          "day": 12,
+          "en": "The gingerbread house",
+          "fr": "La maison en pain d’épices",
+          "instagram": "https://www.instagram.com/p/Dgn_m7tDhEK/",
+          "slug": "maison-pain-depices",
+          "tags": [
+            "Noël",
+            "pain d’épices",
+            "gingerbread"
+          ]
+        },
+        {
+          "date": "2026-12-07",
+          "day": 13,
+          "en": "The owl in a winter hat",
+          "fr": "Le hibou avec tuque d’hiver",
+          "instagram": "https://www.instagram.com/p/DgqUza0EclU/",
+          "slug": "hibou-tuque-hiver",
+          "tags": [
+            "hiver",
+            "hibou",
+            "owl"
+          ]
+        },
+        {
+          "date": "2026-12-08",
+          "day": 14,
+          "en": "The snowman and his little bird",
+          "fr": "Le bonhomme de neige et son oiseau",
+          "instagram": "https://www.instagram.com/p/Dgs9x5Fjv5k/",
+          "slug": "bonhomme-de-neige-oiseau",
+          "tags": [
+            "hiver",
+            "bonhomme de neige",
+            "snowman"
+          ]
+        }
+      ],
+      "pdf_pages": 8
+    }
+  ],
+  "current_week": {
+    "week": 3,
+    "start": 15,
+    "end": 21
+  }
+}
