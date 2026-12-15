@@ -1,7 +1,7 @@
 {
   "channel": "Coloriage du jour",
   "handle": "@coloriage.du.jour",
-  "through_day": 15,
+  "through_day": 21,
   "format": "One PDF per week",
   "page_size": "US Letter (8.5 x 11 in)",
   "packs": [
@@ -202,11 +202,108 @@
         }
       ],
       "pdf_pages": 8
+    },
+    {
+      "week": 3,
+      "title": "Semaine 3",
+      "subtitle": "Pages 15 à 21 • 7 coloriages",
+      "file": "packs/coloriages-semaine-3-pages-015-021.pdf",
+      "cover": "assets/covers/coloriages-semaine-3-couverture.jpg",
+      "pages": [
+        {
+          "date": "2026-12-09",
+          "day": 15,
+          "en": "The seal",
+          "fr": "Le phoque",
+          "instagram": "https://www.instagram.com/p/DgviT1gDiZl/",
+          "slug": "phoque",
+          "tags": [
+            "hiver",
+            "phoque",
+            "seal"
+          ]
+        },
+        {
+          "date": "2026-12-10",
+          "day": 16,
+          "en": "The reindeer",
+          "fr": "Le renne",
+          "instagram": "https://www.instagram.com/p/DgyI8RFjhn6/",
+          "slug": "renne",
+          "tags": [
+            "Noël",
+            "renne",
+            "reindeer"
+          ]
+        },
+        {
+          "date": "2026-12-11",
+          "day": 17,
+          "en": "The skates and the mittens",
+          "fr": "Les patins et les mitaines",
+          "instagram": "https://www.instagram.com/p/Dg0r9thDi-s/",
+          "slug": "patins-et-mitaines",
+          "tags": [
+            "hiver",
+            "patinage",
+            "ice skating"
+          ]
+        },
+        {
+          "date": "2026-12-12",
+          "day": 18,
+          "en": "The ice castle",
+          "fr": "Le château de glace",
+          "instagram": "https://www.instagram.com/p/Dg36fDRDi6H/",
+          "slug": "chateau-de-glace",
+          "tags": [
+            "hiver",
+            "château",
+            "ice castle"
+          ]
+        },
+        {
+          "date": "2026-12-13",
+          "day": 19,
+          "en": "The holiday train",
+          "fr": "Le train des fêtes",
+          "instagram": "https://www.instagram.com/p/Dg6c_HIk4zj/",
+          "slug": "train-des-fetes",
+          "tags": [
+            "Noël",
+            "train",
+            "Christmas train"
+          ]
+        },
+        {
+          "date": "2026-12-14",
+          "day": 20,
+          "en": "The smiling snowflake",
+          "fr": "Le flocon de neige souriant",
+          "instagram": "https://www.instagram.com/p/Dg8e8Kajz_e/",
+          "slug": "flocon-de-neige-souriant",
+          "tags": [
+            "hiver",
+            "flocon",
+            "snowflake"
+          ]
+        },
+        {
+          "date": "2026-12-15",
+          "day": 21,
+          "en": "The decorated Christmas tree",
+          "fr": "Le sapin décoré",
+          "instagram": "https://www.instagram.com/p/Dg-_H8sjvY_/",
+          "slug": "sapin-decore",
+          "tags": [
+            "Noël",
+            "sapin",
+            "Christmas tree"
+          ]
+        }
+      ],
+      "pdf_pages": 8
     }
   ],
-  "current_week": {
-    "week": 3,
-    "start": 15,
-    "end": 21
-  }
+  "current_week": null
 }
