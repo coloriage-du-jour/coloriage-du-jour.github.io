@@ -1,7 +1,7 @@
 {
   "channel": "Coloriage du jour",
   "handle": "@coloriage.du.jour",
-  "through_day": 21,
+  "through_day": 28,
   "format": "One PDF per week",
   "page_size": "US Letter (8.5 x 11 in)",
   "packs": [
@@ -299,6 +299,107 @@
             "Noël",
             "sapin",
             "Christmas tree"
+          ]
+        }
+      ],
+      "pdf_pages": 8
+    },
+    {
+      "week": 4,
+      "title": "Semaine 4",
+      "subtitle": "Pages 22 à 28 • 7 coloriages",
+      "file": "packs/coloriages-semaine-4-pages-022-028.pdf",
+      "cover": "assets/covers/coloriages-semaine-4-couverture.jpg",
+      "pages": [
+        {
+          "date": "2026-12-16",
+          "day": 22,
+          "en": "The Christmas elf",
+          "fr": "Le lutin de Noël",
+          "instagram": "https://www.instagram.com/p/DhBrkYGk8MC/",
+          "slug": "lutin-de-noel",
+          "tags": [
+            "Noël",
+            "lutin",
+            "elf"
+          ]
+        },
+        {
+          "date": "2026-12-17",
+          "day": 23,
+          "en": "The Christmas wreath",
+          "fr": "La couronne de Noël",
+          "instagram": "https://www.instagram.com/p/DhEI9JdDLDS/",
+          "slug": "couronne-de-noel",
+          "tags": [
+            "Noël",
+            "couronne",
+            "wreath"
+          ]
+        },
+        {
+          "date": "2026-12-18",
+          "day": 24,
+          "en": "The Christmas stocking",
+          "fr": "La chaussette de Noël",
+          "instagram": "https://www.instagram.com/p/DhGtXSqDO8r/",
+          "slug": "chaussette-de-noel",
+          "tags": [
+            "Noël",
+            "chaussette",
+            "stocking"
+          ]
+        },
+        {
+          "date": "2026-12-19",
+          "day": 25,
+          "en": "The little angel",
+          "fr": "Le petit ange",
+          "instagram": "https://www.instagram.com/p/DhJVftsDMhi/",
+          "slug": "petit-ange",
+          "tags": [
+            "Noël",
+            "ange",
+            "angel"
+          ]
+        },
+        {
+          "date": "2026-12-20",
+          "day": 26,
+          "en": "The smiling Christmas ornament",
+          "fr": "La boule de Noël souriante",
+          "instagram": "https://www.instagram.com/p/DhL3DgcEzs4/",
+          "slug": "boule-de-noel-souriante",
+          "tags": [
+            "Noël",
+            "boule",
+            "ornament"
+          ]
+        },
+        {
+          "date": "2026-12-21",
+          "day": 27,
+          "en": "The winter lantern",
+          "fr": "La lanterne d’hiver",
+          "instagram": "https://www.instagram.com/p/DhObr8VCREp/",
+          "slug": "lanterne-hiver",
+          "tags": [
+            "hiver",
+            "lanterne",
+            "lantern"
+          ]
+        },
+        {
+          "date": "2026-12-22",
+          "day": 28,
+          "en": "The snow globe",
+          "fr": "La boule à neige",
+          "instagram": "https://www.instagram.com/p/DhRBWoykyBE/",
+          "slug": "boule-a-neige",
+          "tags": [
+            "hiver",
+            "boule à neige",
+            "snow globe"
           ]
         }
       ],
